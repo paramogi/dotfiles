@@ -1,5 +1,5 @@
 [user]
-    name = mogi
+    name = miguel
     email = git@paramogi.world
     signingKey = ~/.ssh/id_ed25519.pub
 [core]
